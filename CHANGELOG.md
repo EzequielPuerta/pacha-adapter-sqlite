@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-23
+
+### Fixed
+
+- The test suite passes on Windows: the test that reopens a file database now closes it before removing it. The published code is the same as in 0.1.1.
+
 ## [0.1.1] - 2026-12-22
 
 ### Fixed
