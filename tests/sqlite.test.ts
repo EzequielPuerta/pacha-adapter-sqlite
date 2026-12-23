@@ -241,9 +241,11 @@ describe('SqliteCollection specifics', () => {
 		const first = new DatabaseSync(file);
 		await new SqliteCollection<Row>(first, 'items', options).put({ id: 'a', owner: 'u' });
 		first.close();
-		const again = new SqliteCollection<Row>(new DatabaseSync(file), 'items', options);
+		const second = new DatabaseSync(file);
+		const again = new SqliteCollection<Row>(second, 'items', options);
 		expect(await again.get('a')).toEqual({ id: 'a', owner: 'u' });
 		await expect(again.put({ id: 'b', owner: 'u' })).rejects.toThrow(/Unique constraint/);
+		second.close();
 		await rm(dir, { recursive: true, force: true });
 	});
 });

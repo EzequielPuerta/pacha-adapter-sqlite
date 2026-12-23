@@ -1,6 +1,6 @@
 {
 	"name": "@pacha-cms/adapter-sqlite",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "SQLite storage for pacha: collections as real tables with typed columns, on node:sqlite or better-sqlite3.",
 	"license": "MIT",
 	"author": "Ezequiel Puerta",
